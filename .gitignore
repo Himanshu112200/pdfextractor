@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+.venv/
+*.pyc
+
+# Outputs
+demo/output/
+demo/output-*/
+**/pages/
+**/pages_cropped/
+**/embedded/
+**/embedded_cropped/
+**/charts_deplot/
+**/tables_pdfplumber/
+
+# Local PDFs
+demo/*.pdf
+
+# Model weights (ignored by default)
+demo/model/*.pt
+
+# macOS
+.DS_Store
